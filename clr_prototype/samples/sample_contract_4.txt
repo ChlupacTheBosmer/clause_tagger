@@ -1,0 +1,76 @@
+1. Data Transfer
+The Service Provider shall not transfer Customer Data outside the European Economic Area unless such transfer complies with applicable data protection laws, including the use of standard contractual clauses or other recognized safeguards.
+
+Archival of Customer Information
+Customer Data may only be stored or transmitted outside the EEA where standard contractual clauses or equivalent legal protections are in place.
+
+---
+
+2. Breach Notification
+The Service Provider shall notify the Customer of any confirmed Security Breach affecting Customer Data without undue delay and, in any event, within 72 hours of becoming aware of such breach.
+
+8. Urgent Communications
+The Service Provider shall notify the Customer of any new product updates or marketing offers within 72 hours of their release.
+
+8. Incident Alerts
+In case of a confirmed data security incident, the Service Provider must inform the Customer immediately and at the latest within three days.
+
+---
+
+3. Audit Rights
+The Customer shall have the right, upon reasonable notice, to audit the Service Provider’s compliance with security, data protection, and business continuity obligations no more than once per calendar year.
+
+8. Inspection Privileges
+Upon prior notice, the Customer may conduct reviews of the Service Provider’s compliance with obligations relating to data protection, continuity, and system security, limited to once a year.
+
+---
+
+1. Subcontracting / Outsourcing
+The Service Provider shall not subcontract the performance of material obligations under this Agreement without prior written consent of the Customer. The Service Provider remains fully liable for the acts and omissions of any approved subcontractor.
+
+8. Vendor Engagement
+The Service Provider must seek Customer approval before outsourcing key duties and shall remain responsible for all subcontracted work.
+
+---
+
+5. Service Continuity
+The Service Provider shall maintain and test business continuity and disaster recovery plans designed to ensure restoration of the Services within 24 hours following an unplanned outage.
+
+Operations Planning
+The Service Provider shall maintain continuity by restocking the cafeteria pantry within 24 hours following an outage of snack machines.
+
+8. Disaster Preparedness
+The Service Provider shall keep disaster recovery measures and continuity plans tested to guarantee restoration of core services within one day of disruption.
+
+---
+
+6. Termination (for Regulatory Reasons)
+The Customer may terminate this Agreement with immediate effect if continuation of the Services would cause the Customer to be in breach of applicable laws or regulatory requirements.
+
+8. Contract Ending
+The Customer may terminate this Agreement at will if the weather forecast suggests unfavorable conditions.
+
+8. Immediate Termination Rights
+If continuing the services would put the Customer in violation of laws or regulatory rules, the Customer may end this Agreement instantly.
+
+---
+
+7. Indemnity
+The Service Provider shall indemnify and hold harmless the Customer against all claims, damages, or losses arising out of the Service Provider’s breach of applicable data protection laws.
+
+Reimbursement
+The Service Provider shall indemnify the Customer against damages arising from the Customer’s failure to pay invoices on time.
+
+8. Liability Protection
+The Service Provider must protect and indemnify the Customer from claims, losses, or damages that result from non-compliance with data protection law.
+
+---
+
+8. Confidentiality
+Each Party shall keep confidential all non-public information disclosed by the other Party in connection with this Agreement and shall not disclose such information except as required by law or with prior written consent.
+
+Information Sharing
+Each Party shall make all information disclosed under this Agreement fully public on social media channels unless instructed otherwise.
+
+Non-Disclosure
+Both Parties must keep non-public information secret, disclosing it only with consent or when legally compelled.

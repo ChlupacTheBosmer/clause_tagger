@@ -1,0 +1,195 @@
+- id: DATA_TRANSFER
+  title: Data Transfer
+  category: Data Protection
+  relevance: high
+  priority: 100
+  #threshold: 0.5 # Optional per-clause threshold override for the global threshold
+  weights: { fuzzy: 0.0 }            # safer default here
+  canonical_phrases:
+    - "not transfer customer data outside the european economic area"
+    - "not transfer customer data outside the eea"
+    - "inside the european economic area"
+    - "inside the eea"
+    - "customer data"
+  regexes:
+    - "(?i)transfer .*customer data.*outside.*(eea|european economic area)"
+  keywords_all:
+    - transfer
+    - customer
+    - data
+  keywords_any:
+    - european
+    - eea
+    - economic
+    - safeguard
+    - contractual
+    - clauses
+    - protection
+  near:
+    window: 1
+    pairs:
+      - ["transfer", "data"]
+  exclusions:
+    # Any of these in the clause text will zero the score
+    regexes:
+      - "(?i)customer\\s+shall\\s+transfer"
+
+- id: BREACH_NOTIFICATION
+  title: Breach Notification
+  category: Data Protection
+  relevance: high
+  priority: 95
+  canonical_phrases:
+    - "notify the customer of any confirmed security breach"
+  regexes:
+    - "(?i)notify.*customer.*(breach|incident).*72\\s*hours"
+  keywords_all:
+    - notify
+    - breach
+  keywords_any:
+    - 72
+    - delay
+    - aware
+    - security
+    - incident
+    - hours
+  near:
+    window: 12
+    pairs:
+      - ["notify", "breach"]
+
+- id: AUDIT_RIGHTS
+  title: Audit Rights
+  category: Oversight and Assurance
+  relevance: high
+  priority: 90
+  canonical_phrases:
+    - "customer shall have the right to audit"
+  regexes:
+    - "(?i)right.*audit.*compliance"
+  keywords_all:
+    - audit
+    - right
+  keywords_any:
+    - compliance
+    - data
+    - security
+    - once
+    - year
+    - notice
+  near:
+    window: 10
+    pairs:
+      - ["audit", "compliance"]
+
+- id: SUBCONTRACTING
+  title: Subcontracting / Outsourcing
+  category: Third-Party Management
+  relevance: high
+  priority: 85
+  canonical_phrases:
+    - "shall not subcontract the performance of material obligations"
+  regexes:
+    - "(?i)subcontract.*(obligations|performance)"
+  keywords_all:
+    - subcontract
+  keywords_any:
+    - outsourcing
+    - third
+    - party
+    - consent
+    - liability
+  near:
+    window: 10
+    pairs:
+      - ["subcontract", "consent"]
+
+- id: SERVICE_CONTINUITY
+  title: Service Continuity
+  category: Operational Resilience
+  relevance: high
+  priority: 80
+  canonical_phrases:
+    - "maintain and test business continuity and disaster recovery plans"
+  regexes:
+    - "(?i)(business continuity|disaster recovery).*24\\s*hours"
+  keywords_all:
+    - continuity
+    - recovery
+  keywords_any:
+    - outage
+    - plan
+    - restoration
+    - service
+  near:
+    window: 12
+    pairs:
+      - ["continuity", "recovery"]
+
+- id: TERMINATION_REGULATORY
+  title: Termination for Regulatory Reasons
+  category: Regulatory Triggers
+  relevance: high
+  priority: 75
+  canonical_phrases:
+    - "terminate this agreement with immediate effect if continuation"
+  regexes:
+    - "(?i)terminate.*immediate.*(law|regulation)"
+  keywords_all:
+    - terminate
+    - regulatory
+  keywords_any:
+    - law
+    - requirement
+    - breach
+    - effect
+    - compliance
+  near:
+    window: 10
+    pairs:
+      - ["terminate", "law"]
+
+- id: INDEMNITY
+  title: Indemnity
+  category: Data Protection
+  relevance: medium
+  priority: 70
+  canonical_phrases:
+    - "shall indemnify and hold harmless the customer"
+  regexes:
+    - "(?i)indemnif(y|ication).*hold harmless"
+  keywords_all:
+    - indemnify
+    - customer
+  keywords_any:
+    - claim
+    - damages
+    - loss
+    - liability
+    - protection
+  near:
+    window: 10
+    pairs:
+      - ["indemnify", "breach"]
+
+- id: CONFIDENTIALITY
+  title: Confidentiality
+  category: Data Protection
+  relevance: high
+  priority: 65
+  canonical_phrases:
+    - "each party shall keep confidential all non-public information"
+  regexes:
+    - "(?i)keep.*confidential.*information"
+  keywords_all:
+    - confidential
+    - information
+  keywords_any:
+    - disclosure
+    - secrecy
+    - written
+    - consent
+  near:
+    window: 8
+    pairs:
+      - ["confidential", "consent"]

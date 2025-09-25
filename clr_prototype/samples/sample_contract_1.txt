@@ -1,0 +1,30 @@
+ICT SERVICES AGREEMENT
+
+This ICT Services Agreement (the "Agreement") is entered into between A ("Service Provider") and ACME Corp ("Customer").
+
+1. Data Transfer
+The Service Provider shall not transfer Customer Data outside the European Economic Area unless such transfer complies with applicable data protection laws, including the use of standard contractual clauses or other recognized safeguards.
+
+2. Breach Notification
+The Service Provider shall notify the Customer of any confirmed Security Breach affecting Customer Data without undue delay and, in any event, within 72 hours of becoming aware of such breach.
+
+3. Audit Rights
+The Customer shall have the right, upon reasonable notice, to audit the Service Provider’s compliance with security, data protection, and business continuity obligations no more than once per calendar year.
+
+4. Subcontracting
+The Service Provider shall not subcontract the performance of material obligations under this Agreement without prior written consent of the Customer. The Service Provider remains fully liable for the acts and omissions of any approved subcontractor.
+
+5. Service Continuity
+The Service Provider shall maintain and test business continuity and disaster recovery plans designed to ensure restoration of the Services within 24 hours following an unplanned outage.
+
+6. Termination for Regulatory Reasons
+The Customer may terminate this Agreement with immediate effect if continuation of the Services would cause the Customer to be in breach of applicable laws or regulatory requirements.
+
+7. Indemnity
+The Service Provider shall indemnify and hold harmless the Customer against all claims, damages, or losses arising out of the Service Provider’s breach of applicable data protection laws.
+
+8. Confidentiality
+Each Party shall keep confidential all non-public information disclosed by the other Party in connection with this Agreement and shall not disclose such information except as required by law or with prior written consent.
+
+9. Governing Law
+This Agreement shall be governed by and construed in accordance with the laws of the Czech Republic.

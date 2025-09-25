@@ -1,0 +1,10 @@
+weights:
+  exact: 0.65
+  regex: 0.55
+  all_kw: 0.30
+  any_kw: 0.15
+  near: 0.25
+  fuzzy: 0.20
+  semantic: 0.2
+
+threshold: 1.0
